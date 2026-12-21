@@ -1,6 +1,6 @@
 # Broker opt-out LXC
 
-A personal [Proxmox VE Helper Scripts](https://community-scripts.org/scripts) style installer for [fuck-data-brokers](https://github.com/gary23w/f-ck_data_brokers).
+A personal [Proxmox VE Helper Scripts](https://community-scripts.org/scripts) style installer for [f*ck_data_brokers](https://databrokers.dev/). Its [source code](https://github.com/gary23w/f-ck_data_brokers) is available on GitHub.
 
 It is **not** in the official catalog. The container is created by the [community-scripts engine](https://github.com/community-scripts/core). This repo only supplies the two app scripts.
 
